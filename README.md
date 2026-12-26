@@ -17,12 +17,17 @@ I care about results that hold up: rules fixed in advance, LLM outputs checked a
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**gpu-scheduling-paper**](https://github.com/OSir-IDE/gpu-scheduling-paper) | Can software defer AI-chip purchases? Trace-driven simulation of an 8×H100 LLM serving cluster on real inference traffic. Queue scheduling saved no GPUs; pooling three models on a shared cluster needed 23% fewer in the idealised case. Group project. | Python, discrete-event simulation, queueing, forecasting |
-| [**health-agent**](https://github.com/OSir-IDE/health-agent) | Multi-step agent that turns my Garmin data into a daily health report and a personalized news digest on Telegram. Rules compute the facts, a local LLM only rewrites them, with checks on numbers and sources. Used every day. | Python, LangGraph, Ollama, embeddings, SQLite, pytest |
+| [**health-agent**](https://github.com/OSir-IDE/health-agent) | Multi-step agent that turns my Garmin data into a daily health report and a personalized news digest on Telegram. Rules compute the facts, a local LLM only interprets questions and rewrites the text, with checks on numbers and sources. Used every day. | Python, LangGraph, Ollama, embeddings, SQLite, pytest |
+| [**rag-verifier**](https://github.com/OSir-IDE/rag-verifier) | Checks whether a claim is supported or contradicted by a text. The LLM only decides whether the two are about the same thing; deterministic code compares the values. Preregistered evaluation: 43/52 correct on the claims it is built for (95% CI 70–91%), 36/52 for the LLM asked directly (56–80%); on other claims the LLM alone did better (35/50 against 18/50). Descriptive results, limits in the repo. | Python, Transformers, Qwen2.5-7B, CrossEncoder, pytest |
 | [**Italian food market entry (NYC)**](https://github.com/OSir-IDE/Accenture-italian-food-market-entry-nyc) | Consulting case brought by **Accenture** and presented to their team: where and how an Italian food brand should open its first NYC store, from 172 Manhattan restaurants, regression and geospatial analysis. | pandas, statsmodels, folium |
+
+### Group projects (in teammates' repositories)
+
+- [**Yapper**](https://github.com/Hugorrot/language-tutor) (LUISS, AI Frontiers, 2026): voice language tutor that remembers the learner's mistakes and turns them into flashcards. FastAPI, SQLite, Chroma, OpenAI API.
+- [**Classical pipeline vs multi-agent system**](https://github.com/qtedd/reply-classical-vs-multiagent-813641) (LUISS × Reply, 2026): the same airport-transit anomaly detection task built twice, with classical machine learning and with local LLM agents, then compared.
 
 ### Other work (code not public yet)
 
 - **What Measures, What Earns, What Replicates** (working paper, 2026, not peer reviewed): 146 tests of AI in markets, with rules fixed before seeing the results. Models helped rank crash risk, but lost 17 of 22 comparisons on returns.
-- **rag_verifier** (independent project, 2026): Python package that checks whether a claim is supported or contradicted by a text. The LLM only decides whether the two are about the same thing; deterministic code compares the values. 430 tests; preregistered evaluation in progress, no accuracy figures yet.
 - **Customer segmentation** (LUISS × Jakala, 2026): 21,012 customers of a fashion retailer, K-Means tuned with Optuna, delivered with a Streamlit dashboard.
 - **Radio LUISS recorder**: web app the news team uses to schedule and download show recordings, with a "speech only" version (music removed by an audio model).
