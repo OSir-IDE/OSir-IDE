@@ -25,7 +25,7 @@ I do it with data and, more and more, with AI. MSc student in Data Science and M
 
 ### Tools
 
-**Main:** Python, SQL, R, pandas, scikit-learn, statsmodels, LangGraph, MCP, Hugging Face Transformers, Ollama, pytest, Git
+**Main:** Python, SQL, pandas, scikit-learn, statsmodels, LangGraph, MCP, Hugging Face Transformers, Ollama, pytest, Git
 
 **Also used:** NumPy, Optuna, Docker, Jupyter, Streamlit, Tableau, D3.js, Bloomberg Terminal, WRDS
 
