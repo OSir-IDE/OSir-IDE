@@ -8,7 +8,7 @@ I care about results that hold up: rules fixed in advance, LLM outputs checked a
 
 - 🛠️ **Programming:** Python
 - 📊 **Used in my projects:** pandas · NumPy · scikit-learn · statsmodels · Optuna · pytest
-- 🤖 **GenAI:** LLMs (Hugging Face Transformers, Ollama) · LangGraph · RAG · LLM evaluation
+- 🤖 **GenAI:** LLMs (Hugging Face Transformers, Ollama) · LangGraph · MCP · RAG · LLM evaluation
 - 🧰 **Tools:** Git · Docker · Jupyter · Streamlit · Tableau · D3.js · Bloomberg Terminal · WRDS
 - 🌍 Italian (native) · English (C2)
 
@@ -16,8 +16,8 @@ I care about results that hold up: rules fixed in advance, LLM outputs checked a
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**health-agent**](https://github.com/OSir-IDE/health-agent)<br>[demo](https://osir-ide.github.io/health-agent/) · [article](https://osir-ide.github.io/health-agent/article.html) | Turns my Garmin data into a daily health report and news digest on Telegram, with a local LLM. Used every day. Now also a tool-calling agent over MCP, compared with the fixed pipeline on 60 questions with rules fixed in advance: no visible difference on the 36 questions both can handle, 24/24 against 0/24 on those that need several steps or a search across months or weeks. Synthetic data, descriptive results. | Python, LangGraph, MCP, Ollama, LLM evaluation, pytest |
 | [**gpu-scheduling-paper**](https://github.com/OSir-IDE/gpu-scheduling-paper) | Can software defer AI-chip purchases? Trace-driven simulation of an 8×H100 LLM serving cluster on real inference traffic. Queue scheduling saved no GPUs; pooling three models on a shared cluster needed 23% fewer in the idealised case. Group project. | Python, discrete-event simulation, queueing, forecasting |
-| [**health-agent**](https://github.com/OSir-IDE/health-agent) | Multi-step agent that turns my Garmin data into a daily health report and a personalized news digest on Telegram. Rules compute the facts, a local LLM only interprets questions and rewrites the text, with checks on numbers and sources. Used every day. | Python, LangGraph, Ollama, embeddings, SQLite, pytest |
 | [**rag-verifier**](https://github.com/OSir-IDE/rag-verifier) | Checks whether a claim is supported or contradicted by a text. The LLM only decides whether the two are about the same thing; deterministic code compares the values. Preregistered evaluation: 43/52 correct on the claims it is built for (95% CI 70–91%), 36/52 for the LLM asked directly (56–80%); on other claims the LLM alone did better (35/50 against 18/50). Descriptive results, limits in the repo. | Python, Transformers, Qwen2.5-7B, CrossEncoder, pytest |
 | [**Italian food market entry (NYC)**](https://github.com/OSir-IDE/Accenture-italian-food-market-entry-nyc) | Consulting case brought by **Accenture** and presented to their team: where and how an Italian food brand should open its first NYC store, from 172 Manhattan restaurants, regression and geospatial analysis. | pandas, statsmodels, folium |
 
