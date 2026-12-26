@@ -2,9 +2,9 @@
 
 **I like to investigate: to understand how a phenomenon works and represent it as faithfully as possible.**
 
-[LinkedIn](https://www.linkedin.com/in/orfeo-sirianni/)
-
 I do it with data and, more and more, with AI. MSc student in Data Science and Management at LUISS Guido Carli, Rome, with a BSc in Economics and Management. When I evaluate a model, I fix the rules before I see the results, and I publish them even when they go against my idea.
+
+[LinkedIn](https://www.linkedin.com/in/orfeo-sirianni/)
 
 ### Featured projects
 
