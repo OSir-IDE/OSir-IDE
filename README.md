@@ -1,10 +1,10 @@
 ## Hi, I'm Orfeo 👋
 
-**I build LLM systems and test whether they actually work.**
+**I like to investigate: to understand how a phenomenon works and represent it as faithfully as possible.**
 
 [LinkedIn](https://www.linkedin.com/in/orfeo-sirianni/)
 
-MSc student in Data Science and Management at LUISS Guido Carli, Rome, with a BSc in Economics and Management. In my model evaluations I fix the rules before I see the results, and I publish them even when they go against my idea.
+I do it with data and, more and more, with AI. MSc student in Data Science and Management at LUISS Guido Carli, Rome, with a BSc in Economics and Management. When I evaluate a model, I fix the rules before I see the results, and I publish them even when they go against my idea.
 
 ### Featured projects
 
