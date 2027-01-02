@@ -14,6 +14,7 @@ I do it with data and, more and more, with AI. MSc student in Data Science and M
 | [**Dove studiare**](https://github.com/OSir-IDE/dove-studiare)<br>[Live site](https://osir-ide.github.io/dove-studiare/) (in Italian) | Compares 41 Italian university provinces on rent, fees, grants and daily life, using official open data. You choose what matters to you. Built with Claude Code. | The same space costs over three times as much in Milan as in Messina. Changing the weights can move half the provinces by more than 20 places, so there is no "official" ranking. |
 | [**gpu-scheduling-paper**](https://github.com/OSir-IDE/gpu-scheduling-paper) | Can software delay buying AI chips? A simulation of an LLM serving cluster on real traffic. Group project, which I led. | Smarter queues saved no GPUs. Pooling three models on shared GPUs needed 23% fewer, in the idealised case. |
 | [**rag-verifier**](https://github.com/OSir-IDE/rag-verifier) | Checks a claim against a text: the LLM matches the subject, code compares the values. | 43 of 52 right on the claims it is built for, 36 for the LLM alone. On other claims the LLM alone did better. |
+| [**judging-in-parts**](https://github.com/OSir-IDE/judging-in-parts) | Do LLMs judge better when they break the decision into parts? A study of four open models, with rules fixed in advance. | On the main test, all four models became less accurate. On a second test, the loss did not recur in every model. |
 | [**Italian food in NYC**](https://github.com/OSir-IDE/Accenture-italian-food-market-entry-nyc) | Where should an Italian food brand open its first New York store? Case by Accenture, presented to their team. Group project. | We recommended SoHo, after analysing 172 Manhattan restaurants. |
 
 ### More work
@@ -24,10 +25,16 @@ I do it with data and, more and more, with AI. MSc student in Data Science and M
 - **Customer segmentation** (LUISS × Jakala, code not public): 21,012 customers of a fashion retailer, with a Streamlit dashboard.
 - **Radio LUISS**: I am Head of News & Information, and I built the web app the team uses to schedule and download show recordings (code not public).
 
+### Open source
+
+- [**python-garminconnect**](https://github.com/cyberjunky/python-garminconnect/pull/533): clarified in the docs which night the sleep and HRV methods return, after checking it on 14 days of my own data. Merged.
+
 ### Tools
 
 **Main:** Python, pandas, scikit-learn, statsmodels, LangGraph, MCP, Hugging Face Transformers, Ollama, pytest, Git
 
-**Also used:** SQL, NumPy, Optuna, Docker, Jupyter, Streamlit, Tableau, D3.js, Bloomberg Terminal, WRDS
+**Also used:** Excel, NumPy, Optuna, Docker, Jupyter, Streamlit, Tableau, D3.js, Bloomberg Terminal, WRDS
+
+**Learning:** SQL
 
 **Languages:** Italian (native), English (C2)
