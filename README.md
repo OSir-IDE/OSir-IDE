@@ -1,12 +1,27 @@
-## Hi, I'm Orfeo 👋
+<img src="assets/hero.svg" width="100%" alt="Start from a question, find the data, tell what it shows.">
 
-**I like to investigate: to understand how a phenomenon works and represent it as faithfully as possible.**
-
-I do it with data and, more and more, with AI. MSc student in Data Science and Management at LUISS Guido Carli, Rome, with a BSc in Economics and Management. When I evaluate a model, I fix the rules before I see the results, and I publish them even when they go against my idea.
+Hi, I'm Orfeo. **I like to understand how a phenomenon works and represent it as faithfully as possible.** MSc student in Data Science and Management at LUISS Guido Carli, Rome, with a BSc in Economics and Management. When I evaluate a model, I fix the rules before I see the results, and I publish them even when they go against my idea.
 
 [LinkedIn](https://www.linkedin.com/in/orfeo-sirianni/)
 
-### Featured projects
+### Six questions I tried to answer
+
+Click one to open the project. The charts use each project's own data (synthetic for the health one); the hotel is just an example.
+
+<p align="center">
+  <a href="https://github.com/OSir-IDE/dove-studiare"><img src="assets/dove-studiare.svg" width="410" alt="Where can a student afford to live? The same 20 square metres cost three times as much in Milan as in Messina."></a>
+  <a href="https://github.com/OSir-IDE/Accenture-italian-food-market-entry-nyc"><img src="assets/italian-food-nyc.svg" width="410" alt="Where should an Italian food brand open in New York? We recommended SoHo, after studying 172 Italian restaurants in Manhattan."></a>
+  <a href="https://github.com/OSir-IDE/gpu-scheduling-paper"><img src="assets/gpu-scheduling.svg" width="410" alt="Can software delay buying AI chips? Smarter queues saved no GPUs. Sharing did: 23% fewer, in an ideal simulation."></a>
+  <a href="https://github.com/OSir-IDE/health-agent"><img src="assets/health-agent.svg" width="410" alt="Can I just ask an AI about my health data? Yes, if the AI can choose where to look. Example on synthetic data: in which month did I run the most? The agent found May, a fixed program looked at January."></a>
+  <a href="https://github.com/OSir-IDE/rag-verifier"><img src="assets/rag-verifier.svg" width="410" alt="Did the AI get the number right? A tool that checks an AI's claims against the source and flags the wrong ones. Example: the AI says 9/10, the source says 7/10."></a>
+  <a href="https://github.com/OSir-IDE/judging-in-parts"><img src="assets/judging-in-parts.svg" width="410" alt="Does splitting a decision into steps help an AI? Not here: on average 74 right answers out of 100 all at once, 58 in steps. A second test gave mixed results."></a>
+</p>
+
+**Try them:** [health-agent demo](https://osir-ide.github.io/health-agent/) and [article](https://osir-ide.github.io/health-agent/article.html), [Dove studiare](https://osir-ide.github.io/dove-studiare/) (in Italian).
+
+<details>
+<summary><b>The six projects in words, with results and limits</b></summary>
+<br>
 
 | Project | What it is | Result |
 | --- | --- | --- |
@@ -16,6 +31,8 @@ I do it with data and, more and more, with AI. MSc student in Data Science and M
 | [**rag-verifier**](https://github.com/OSir-IDE/rag-verifier) | Checks a claim against a text: the LLM matches the subject, code compares the values. | 43 of 52 right on the claims it is built for, 36 for the LLM alone. On other claims the LLM alone did better. |
 | [**judging-in-parts**](https://github.com/OSir-IDE/judging-in-parts) | Do LLMs judge better when they break the decision into parts? A study of four open models, with rules fixed in advance. | On the main test, all four models became less accurate. On a second test, the loss did not recur in every model. |
 | [**Italian food in NYC**](https://github.com/OSir-IDE/Accenture-italian-food-market-entry-nyc) | Where should an Italian food brand open its first New York store? Case by Accenture, presented to their team. Group project. | We recommended SoHo, after analysing 172 Manhattan restaurants. |
+
+</details>
 
 ### More work
 
